@@ -1,4 +1,4 @@
-##Tasks we need to complete as a team
+## Tasks we need to complete as a team
 
 * [ ] Branding
 * [ ] Database
